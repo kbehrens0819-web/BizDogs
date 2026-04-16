@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Public+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdad9",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "on-primary-container": "#ff7b7f",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-container": "#003e5c",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed": "#001e2f",
+                    "inverse-primary": "#ffb3b2",
+                    "outline": "#8c7070",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#ae2e39",
+                    "inverse-surface": "#2e3132",
+                    "surface-dim": "#d9dadb",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e7e8e9",
+                    "on-surface-variant": "#584141",
+                    "surface-container-low": "#f3f4f5",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#e0bfbe",
+                    "secondary": "#755b00",
+                    "on-background": "#191c1d",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-surface": "#191c1d",
+                    "background": "#f8f9fa",
+                    "secondary-fixed-dim": "#f2c025",
+                    "surface-bright": "#f8f9fa",
+                    "primary": "#51000d",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#c9e6ff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container": "#edeeef",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#705600",
+                    "secondary-fixed": "#ffdf92",
+                    "on-tertiary-fixed-variant": "#174b6a",
+                    "secondary-container": "#fecb32",
+                    "primary-container": "#7a0019",
+                    "on-primary-fixed": "#410009",
+                    "tertiary": "#00273c",
+                    "on-tertiary-container": "#7ba9cc",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#594400",
+                    "tertiary-fixed-dim": "#9eccf0",
+                    "on-primary-fixed-variant": "#8d1324",
+                    "on-secondary-fixed": "#241a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Public Sans"],
+                    "label": ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(25, 28, 29, 0.05);
+        }
+        .cta-gradient {
+            background: linear-gradient(135deg, #51000d 0%, #7a0019 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto font-['Manrope'] tracking-tight">
+<span class="text-2xl font-bold tracking-tighter text-red-900 dark:text-red-500 uppercase" style="">BizDogs</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Home</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Events</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Join Us</a>
+<a class="text-red-900 dark:text-red-400 font-bold border-b-2 border-red-900 dark:border-red-400 pb-1" href="#" style="">Contact Us</a>
+</div>
+<button class="cta-gradient text-on-primary px-6 py-2 rounded-md font-bold scale-95 active:scale-90 transition-transform" style="">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 max-w-7xl mx-auto px-8">
+<!-- Hero Section -->
+<header class="mb-20">
+<h1 class="text-[3.5rem] font-headline font-extrabold tracking-tight text-primary leading-tight mb-4" style="">
+                Let's Connect.
+            </h1>
+<p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed" style="">
+                Whether you're a prospective student, a business professional, or a fellow dog lover, we’re here to answer your questions about the BizDogs community.
+            </p>
+</header>
+<!-- Bento Layout Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Contact Form Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-10 editorial-shadow">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Full Name</label>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary-container transition-all" placeholder="Jane Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Email Address</label>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary-container transition-all" placeholder="jane@d.umn.edu" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Message</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary-container transition-all" placeholder="How can we help you today?" rows="6"></textarea>
+</div>
+<button class="cta-gradient text-on-primary w-full md:w-auto px-10 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition-opacity" style="" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+<!-- Contact Info & Social Column -->
+<div class="md:col-span-5 flex flex-col gap-8">
+<!-- Info Card -->
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col gap-8">
+<div class="flex items-start gap-6">
+<div class="bg-primary-fixed p-3 rounded-xl text-primary">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>mail</span>
+</div>
+<div>
+<h3 class="text-lg font-headline font-bold text-primary" style="">Email Us</h3>
+<p class="text-on-surface-variant" style="">bizdogs@d.umn.edu</p>
+</div>
+</div>
+<div class="flex items-start gap-6">
+<div class="bg-primary-fixed p-3 rounded-xl text-primary">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>location_on</span>
+</div>
+<div>
+<h3 class="text-lg font-headline font-bold text-primary" style="">Visit Our Community</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">
+                                Lake Superior Hall<br/>
+                                University of Minnesota Duluth<br/>
+                                Duluth, MN 55812
+                            </p>
+</div>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/20">
+<h3 class="text-sm font-bold text-on-surface-variant uppercase tracking-widest mb-6" style="">Follow our Socials</h3>
+<div class="flex gap-4">
+<a class="bg-surface-container-highest p-3 rounded-full hover:bg-secondary-container transition-colors group" href="#" style="">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-secondary-container" style="">share</span>
+</a>
+<a class="bg-surface-container-highest p-3 rounded-full hover:bg-secondary-container transition-colors group" href="#" style="">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-secondary-container" style="">group</span>
+</a>
+<a class="bg-surface-container-highest p-3 rounded-full hover:bg-secondary-container transition-colors group" href="#" style="">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-secondary-container" style="">photo_camera</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Mentor Spotlight Style Card (Visual Accent) -->
+<div class="bg-secondary-container rounded-xl p-8 text-on-secondary-container editorial-shadow">
+<h3 class="text-xl font-headline font-black mb-2" style="">Got any questions?</h3>
+<p class="mb-6 opacity-90 leading-relaxed" style="">Feel free to reach out to our team members at any time. Emails linked in the About Us page. </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-white/20">
+<img alt="BizDogs Bulldog Logo" class="w-full h-full object-cover" data-alt="The official BizDogs mascot logo, a yellow bulldog with a determined expression." src="https://lh3.googleusercontent.com/aida/ADBb0uiqGv4hY4vn72xRwAVzYF8Y_PQHqqg0ha8fBHE79t1qvdoKglTxDNrpc-wclYDG23rDB-ScMv50HB9b4nmvEMwkiVvrP45DtnS9C47CAS_0mClM-GUFhpBaxXuhWm4Xp-GWvs0heG1vhNS4yoIZrS5cc8a4_QNXCkY9-1fPtDgIGhHR655_aiC0oq-SUWdU5b8_L8-vGBe2ajUGsJjS-FV7A1c5TQpNBV428R-lV1HkCrDRfqp0gHY23TcoYBF5XNJ_zdmiR6umSg" style=""/>
+</div>
+<div><p class="font-bold uppercase tracking-tight">BizDogs Mascot</p><p class="text-xs uppercase tracking-tighter opacity-70">Official Representative</p></div>
+</div>
+</div>
+</div>
+<!-- Map Section -->
+<div class="md:col-span-12 relative h-[500px] rounded-xl overflow-hidden editorial-shadow group">
+<img alt="Campus Map" class="w-full h-full object-cover absolute inset-0 group-hover:scale-105 transition-transform duration-700" data-alt="a clean minimalist bird's eye view map of a university campus featuring modern brick buildings and lush green courtyards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFfLOmjsfIXfMk_I48oGjA44RJrMO_nPaQ6Dnqf-B2NWyynejAhsyGOwNgxG6LV65bJV46E1D4RKCMh_e2qYA9FTY9IQXrN942wqcCulPxAvyHA5eoIdPx96ut4Lki8jbVT8sVskZqAbr92wOd2If_7FzyqZBPjEjFc4MXDuGLhfO0rlrL_ZP1bWcEIhd_FcFsXY1xrdmJBG_dB7Jwutj1MGDV1DTXLXHaXvHqRxDxyXLy-K8LzitBM-5YPQRwTRM2oOmC6ER7lwJH" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-10 left-10 right-10 flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="bg-white/95 backdrop-blur-md p-6 rounded-lg max-w-sm">
+<span class="text-xs font-bold text-primary uppercase tracking-widest block mb-2" style="">Location Identity</span>
+<h4 class="text-xl font-headline font-extrabold text-on-surface mb-2" style="">Lake Superior Hall</h4>
+<p class="text-on-surface-variant text-sm" style="">BizDogs LLC is centrally located in the heart of UMD's residential district, offering stunning views and modern amenities.</p>
+</div>
+<a class="bg-white px-8 py-3 rounded-lg font-bold text-primary flex items-center gap-2 hover:bg-primary-fixed transition-colors" href="https://www.google.com/maps/search/UMD+Lake+Superior+Hall" style="" target="_blank">
+                        Open in Maps
+                        <span class="material-symbols-outlined" style="">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-900 font-['Public_Sans'] text-sm">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="text-lg font-black text-stone-900 dark:text-stone-100 uppercase tracking-tighter" style="">BizDogs</span>
+<p class="mt-2 text-stone-500 max-w-xs" style="">Connecting the next generation of business leaders at UMD.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-opacity" href="#" style="">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-opacity" href="#" style="">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-opacity" href="#" style="">UMD Branding Guidelines</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-opacity" href="#" style="">Contact Support</a>
+</div>
+<p class="text-stone-500 dark:text-stone-400 text-center md:text-right" style="">
+                © 2024 BizDogs LLC. University of Minnesota Duluth. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>

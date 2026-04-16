@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events | BizDogs</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffdad9",
+                        "primary-fixed-dim": "#ffb3b2",
+                        "on-primary-container": "#ff7b7f",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-container": "#003e5c",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed": "#001e2f",
+                        "inverse-primary": "#ffb3b2",
+                        "outline": "#8c7070",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#ae2e39",
+                        "inverse-surface": "#2e3132",
+                        "surface-dim": "#d9dadb",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "on-surface-variant": "#584141",
+                        "surface-container-low": "#f3f4f5",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#e0bfbe",
+                        "secondary": "#755b00",
+                        "on-background": "#191c1d",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-surface": "#191c1d",
+                        "background": "#f8f9fa",
+                        "secondary-fixed-dim": "#f2c025",
+                        "surface-bright": "#f8f9fa",
+                        "primary": "#51000d",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#c9e6ff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#705600",
+                        "secondary-fixed": "#ffdf92",
+                        "on-tertiary-fixed-variant": "#174b6a",
+                        "secondary-container": "#fecb32",
+                        "primary-container": "#7a0019",
+                        "on-primary-fixed": "#410009",
+                        "tertiary": "#00273c",
+                        "on-tertiary-container": "#7ba9cc",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#594400",
+                        "tertiary-fixed-dim": "#9eccf0",
+                        "on-primary-fixed-variant": "#8d1324",
+                        "on-secondary-fixed": "#241a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-red-900 dark:text-red-500 uppercase font-['Manrope']" style="">BizDogs</div>
+<div class="hidden md:flex items-center gap-8 font-['Manrope'] tracking-tight">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Home</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">About Us</a>
+<a class="text-red-900 dark:text-red-400 font-bold border-b-2 border-red-900 dark:border-red-400 pb-1" href="#" style="">Events</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Join Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-900 dark:hover:text-red-400 transition-colors" href="#" style="">Contact Us</a>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2 rounded-lg font-bold scale-95 active:scale-90 transition-transform" style="">Join Now</button>
+</div>
+<button class="md:hidden text-primary" style="">
+<span class="material-symbols-outlined" style="">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-24">
+<div class="editorial-grid">
+<div class="col-span-12 lg:col-span-7">
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block" style="">Calendar of Excellence</span>
+<h1 class="text-6xl font-extrabold font-headline tracking-tighter leading-tight mb-8" style="">Elevate Your Network Through the <span class="text-primary" style="">BizDog Experience</span></h1>
+<p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed" style="">From elite corporate site visits to intimate guest speaker series, BizDogs events are designed to bridge the gap between academics and the  professional world.</p>
+</div>
+<div class="hidden lg:flex col-span-5 justify-end items-end">
+<div class="bg-secondary-container p-8 rounded-xl shadow-lg transform rotate-3 max-w-sm">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container mb-4" data-icon="star" style='font-variation-settings: "FILL" 1;'>star</span>
+<h3 class="text-on-secondary-container font-headline font-bold text-xl mb-2" style="">Mentor Spotlight</h3>
+<p class="text-on-secondary-container/80 text-sm" style="">Join us next Thursday for a private roundtable with regional CEOs exploring the future of sustainable logistics.</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Types of Events (Asymmetric Cards) -->
+<section class="bg-surface-container-low py-24 mb-24">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-4xl font-headline font-extrabold tracking-tight mb-16" style="">What the BizDogs Do</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Event Type Card -->
+<div class="group">
+<div class="h-64 w-full bg-surface-container-highest rounded-xl mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="professional students in a modern glass office discussing business strategy during a professional development workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1_4DkHwEui9JaGffliFVjtmeTuNWHkRRELvIrcsS1wheyeJ3ou6Gc0evrL_XB8M8e5EOwDrrodrmcMgLOSQxC8j_1y5GBoJBxUx3lJi_TcjOSdhvFfSwzXSyB_-CKYnOO_9rsVi9lyxE_xe3DilKs9P4hEkDv1xLETLhualOZdg2---0uRA9uUW524Go3EJZ3tSqbBJzr5lVdBTd0fP4Gt5s4Id_y8q81C5S-VKypREqhrj5SKwqkF9tdZ8eT-hju_vwSb6w-dDio" style=""/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-3" style="">Professional Development</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Workshops focusing on technical skills, leadership certification, and personal branding strategies.</p>
+</div>
+<div class="group lg:mt-12">
+<div class="h-64 w-full bg-surface-container-highest rounded-xl mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="inspiring guest speaker at a podium in a university auditorium with focused students in the foreground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg8twY6wggfknOhpULRvMpPSD7QKl-GfE3GSC9m7NRwZvG6BZlDpZKHkmvVejnFb-H6YmTQBomUT88N9UAJ9MsAwHYy1b0cN357JQUxdGNVUo1Wz5B4VKF4WRJBAiAMAwQvsEQ6KZmVXiON1N_qLIUXJgEOo7eR2pXv7YJYQwmObD0MmnK-1ESiy2mK82oCuu1VxeneXcu4nQd9vudigbGFmBuqEsnaPCTccec5UOasxZfZEbIubP69ZslhG65eJ_lBGRKlID8n-UV" style=""/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-3" style="">Guest Speakers</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Engage with industry disruptors and experienced alumni in our monthly "Real-World" speaker series.</p>
+</div>
+<div class="group">
+<div class="h-64 w-full bg-surface-container-highest rounded-xl mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="group of students volunteering together in a community garden wearing matching red t-shirts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrBlC0RNjSDbxq_oSYOUnxkpdeT_SXzUbY0ewZPb2aSstgCGgTNjeH75kRuIYgqx1cYcphx_t5Rm0Gg6SdVRJtY_JsWhNLIWgvBpFzTmpgyLMB5po__h9uk3GQVbhswFBMNtjOx2FmvJ3aSse1iC0k9M5vJbVEW9ratlZf5YIM-yBTFXF9HcOahbKxlFd20rY0XJ4x7-u31NLaV7aEE3X5iPH23lFnMfdY0ZOj4NFJ4zn_sov5V1aqadQ0RsUqpNTwXBKE-qdD-aO1" style=""/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-3" style="">Community Service</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Giving back through organized philanthropic efforts across the Duluth and Superior region.</p>
+</div>
+<div class="group lg:-mt-12">
+<div class="h-64 w-full bg-surface-container-highest rounded-xl mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="modern corporate skyscraper facade with reflection of clouds on a sunny day for site visit theme" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUssBVUJC6oG5BaVSqI6h1ofBUzQPCzuj5-C_by6ele3_ucXYA4aNUnIwoxO_Dtwco-R1S2LG8DpnOgkg-UJZVdU4hCAD8MnSODNlokyrsm1KrJL25naDlIPgrOgrIp1HU38exEMz6jI6C6r9GfRWQ2yg4t3PowY9A9r-imHI85vjJTTtUciVRjkLfScj87aS6Ets9uK6qbjmi120EWcAq-2IB_oIBcELg_B3-JJyRsu7C9xQitKNpajN-F0dJ173LdBBXPGBVAw21" style=""/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-3" style="">Site Visits</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Behind-the-scenes access to corporate headquarters, production facilities, and innovation hubs.</p>
+</div>
+<div class="group">
+<div class="h-64 w-full bg-surface-container-highest rounded-xl mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="diverse group of college students laughing and talking at an outdoor campus social event at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8cLduTORh-VOUyavEL0IXn83KfQvKMVX8LQxkGYfggeBMJlW6xzKxOxkOKPGV1SAz6a63chHYkBNFq4wZwQk7klne62K0vbiTqnNXdrP_adaxGCXLmmXrO6PDLVlDgR2pMjUjfGZ6fsnmLl5q2srkv-hXOM-EDS8MnltYUQc7xKC_xEDigD7KoPSpUAPBstFHwvzV5D5Cjzuhrxm3hVAP07qz37kdFNhk2rOmc44p2pBMJtzjTwwAnmOOO8INMjhW4aNzgcwrsb72" style=""/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-3" style="">Social Gatherings</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Informal networking mixers, game nights, and seasonal retreats to strengthen community bonds.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Calendar (List Layout) -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-headline font-extrabold tracking-tight mb-2" style="">Upcoming Calendar</h2>
+<p class="text-on-surface-variant" style="">Secure your spot for the next events.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 group" style="">
+                    View Full Calendar 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward" style="">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-8">
+<!-- Event Row 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col md:flex-row md:items-center gap-8 border-l-4 border-primary">
+<div class="flex flex-col items-center justify-center min-w-[100px] border-r border-outline-variant/20 pr-8">
+<span class="text-3xl font-black font-headline text-primary" style="">OCT 14</span>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant" style="">Mon</span>
+</div>
+<div class="flex-grow">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-3 inline-block" style="">Professional Development</span>
+<h3 class="text-2xl font-headline font-bold mb-2" style="">LinkedIn Authority Workshop</h3>
+<p class="text-on-surface-variant" style="">Learn how to curate a professional digital presence that attracts Fortune 500 recruiters.</p>
+</div>
+<div class="flex flex-col md:items-end gap-2">
+<span class="text-on-surface font-bold" style="">Labovitz Hall 212</span>
+<span class="text-on-surface-variant text-sm" style="">6:30 PM - 8:00 PM</span>
+</div>
+<button class="bg-primary/5 hover:bg-primary/10 text-primary px-6 py-2 rounded-lg font-bold transition-colors" style="">Register</button>
+</div>
+<!-- Event Row 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col md:flex-row md:items-center gap-8">
+<div class="flex flex-col items-center justify-center min-w-[100px] border-r border-outline-variant/20 pr-8">
+<span class="text-3xl font-black font-headline text-on-surface" style="">OCT 22</span>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant" style="">Tue</span>
+</div>
+<div class="flex-grow">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-3 inline-block" style="">Site Visit</span>
+<h3 class="text-2xl font-headline font-bold mb-2" style="">Target Headquarters Immersion</h3>
+<p class="text-on-surface-variant" style="">Exclusive day trip to Minneapolis for a deep dive into corporate merchandising and operations.</p>
+</div>
+<div class="flex flex-col md:items-end gap-2">
+<span class="text-on-surface font-bold" style="">Target Plaza North</span>
+<span class="text-on-surface-variant text-sm" style="">8:00 AM - 5:00 PM</span>
+</div>
+<button class="bg-primary/5 hover:bg-primary/10 text-primary px-6 py-2 rounded-lg font-bold transition-colors" style="">Apply</button>
+</div>
+<!-- Event Row 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col md:flex-row md:items-center gap-8">
+<div class="flex flex-col items-center justify-center min-w-[100px] border-r border-outline-variant/20 pr-8">
+<span class="text-3xl font-black font-headline text-on-surface" style="">NOV 05</span>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant" style="">Tue</span>
+</div>
+<div class="flex-grow">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-3 inline-block" style="">Guest Speaker</span>
+<h3 class="text-2xl font-headline font-bold mb-2" style="">The Ethics of AI in Finance</h3>
+<p class="text-on-surface-variant" style="">A fireside chat with Sarah Jenkins, VP of Innovation at Global Ledger Solutions.</p>
+</div>
+<div class="flex flex-col md:items-end gap-2">
+<span class="text-on-surface font-bold" style="">UMD Ballroom</span>
+<span class="text-on-surface-variant text-sm" style="">7:00 PM - 8:30 PM</span>
+</div>
+<button class="bg-primary/5 hover:bg-primary/10 text-primary px-6 py-2 rounded-lg font-bold transition-colors" style="">Register</button>
+</div>
+</div>
+</section>
+<!-- Photo Gallery (Bento Grid) -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<h2 class="text-4xl font-headline font-extrabold tracking-tight mb-12 text-center" style="">Previous Events</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[800px]">
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden rounded-2xl group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="students visiting Essentia Health corporate offices with scenic view of Lake Superior through large windows" src="https://lh3.googleusercontent.com/aida/ADBb0uiTjIgvBY6iyvMSgVywaivq3HZHqaTZRdeGWW2ztBy_eqQ6BBnbJ9c81ZgbMXA44L_9HQ75Fz6DFUm0ba7HynEY_D17EBXTnBhXpnLjISd_7sH1m49CDASuRKXE2JE5MXygXJYObD2i1A413uNTOM7igZ-Z38DgoEm6cuP8EF7vWChec1DIVCi876jRJBT84-PR3ESSNzlHMv-oJ54Q1sDYsWKrHUjV5UFBlP1cutU44ULGEQfg3AHPJwNTkyDttCsOan2qKvfhjw" style=""/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-primary/80 to-transparent text-white">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80" style="">Site Visit 2024</span>
+<h4 class="text-xl font-bold font-headline" style="">Essentia Health Tour</h4>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="professional gala dinner event with elegant table settings and soft warm lighting" src="https://lh3.googleusercontent.com/aida/ADBb0uiqGv4hY4vn72xRwAVzYF8Y_PQHqqg0ha8fBHE79t1qvdoKglTxDNrpc-wclYDG23rDB-ScMv50HB9b4nmvEMwkiVvrP45DtnS9C47CAS_0mClM-GUFhpBaxXuhWm4Xp-GWvs0heG1vhNS4yoIZrS5cc8a4_QNXCkY9-1fPtDgIGhHR655_aiC0oq-SUWdU5b8_L8-vGBe2ajUGsJjS-FV7A1c5TQpNBV428R-lV1HkCrDRfqp0gHY23TcoYBF5XNJ_zdmiR6umSg" style=""/>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="group of business students in professional suits shaking hands at a career fair event" src="https://lh3.googleusercontent.com/aida/ADBb0ui3N8NQlYuCT9RQ8Cw-Ad-K9HdDyVbYVBVUWBRGOH4_v1NgknurzSPCPvm8K36cRyVJ_o7Ue2l5ZuxFyWj3Fa6mC7sJ9t1Q2GAwpK1PAOseOrh98-jlCZbKUbRZkYFFg7KsKYuIFSLiWm9_GDbUghPr_VSL2w1MrZ-IzLVfyYKFKYnx5NFtBRHPTzk2FyIN74gegqdEX7pb3pz950hHtK09RBY_kb3GC1vz-hEsEAWgUxCGGytiMmv_-aZdJviMivnr4DepWsIiNW0" style=""/>
+</div>
+<div class="md:col-span-2 relative overflow-hidden rounded-2xl group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="group of students sitting on a bus together for a team building retreat trip" src="https://lh3.googleusercontent.com/aida/ADBb0ujFtmpqdGSViZDfjDIAq4S1wq4V2jfW-09SiG3h-y5a-NzNO-EzdfIknwnmULHYyoykSfMLnGA-oEcKj9tr3JFOwq7DyUwGukuy_wti5FBqHJ1pfQPsBaclC5kMbyKFZPwCMJ2rNJ7_5mWNuB-cwn1KcFV6dVyPFHlPrIzVnWu-L2bx9Bmx2EFrLH8EZszbK642ON1dTpu-PwKX5HtVP112sDKoLj1mcIVWZwmZQgwuvyC9CEaikZcRkPgCBq2B5QPMqbAuKtHeH7o" style=""/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-primary/80 to-transparent text-white">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80" style="">Fall Retreat 2024</span>
+<h4 class="text-xl font-bold font-headline" style="">Team Building</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="max-w-5xl mx-auto px-8">
+<div class="bg-primary rounded-2xl p-16 text-center relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-90"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-headline font-black text-white mb-6" style="">Join us Now!</h2>
+<p class="text-primary-fixed text-lg mb-10 max-w-xl mx-auto" style="">Want to learn more about being a BizDog? Share your email below to learn more about the benefits of this Living Learning Community!</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-grow rounded-lg bg-white/10 border-white/20 text-white placeholder-white/50 focus:ring-secondary-container focus:border-secondary-container" placeholder="student@d.umn.edu" type="email"/>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-lg font-bold hover:brightness-110 transition-all" style="" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto font-['Public_Sans'] text-sm">
+<div class="mb-8 md:mb-0">
+<div class="text-lg font-black text-stone-900 dark:text-stone-100 mb-2" style="">BizDogs</div>
+<p class="text-stone-500 dark:text-stone-400" style="">© 2024 BizDogs LLC. University of Minnesota Duluth. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 hover:opacity-80 transition-opacity" href="#" style="">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 hover:opacity-80 transition-opacity" href="#" style="">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 hover:opacity-80 transition-opacity" href="#" style="">UMD Branding Guidelines</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 hover:opacity-80 transition-opacity" href="#" style="">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>
